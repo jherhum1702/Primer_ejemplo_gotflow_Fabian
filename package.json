@@ -1,0 +1,24 @@
+{
+  "name": "primer_ejemplo_gotflow_fabian",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fdomcas/Primer_ejemplo_gotflow_Fabian.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/fdomcas/Primer_ejemplo_gotflow_Fabian/issues"
+  },
+  "homepage": "https://github.com/fdomcas/Primer_ejemplo_gotflow_Fabian#readme",
+  "dependencies": {
+    "mongoose": "^8.19.3"
+  }
+}
